@@ -1,0 +1,17 @@
+ Cafe Booking System ☕
+
+An online platform to book cafe tables and halls with basic payment facility.  
+
+## 🛠️ Technologies Used
+- HTML, CSS, JavaScript  
+- PHP  
+- MySQL  
+- XAMPP / WAMP  
+
+## 🚀 How to Run
+1. Copy project folder into `htdocs`.  
+2. Import `database.sql` into MySQL.  
+3. Start Apache & MySQL from XAMPP.  
+4. Open in browser: `http://localhost/cafe-booking/`  
+
+✨ *Made with ❤️ by Pratiksha Swami*
